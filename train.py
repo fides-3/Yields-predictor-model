@@ -55,7 +55,7 @@ X = df.drop(columns=["Yield_kg_ha"])
 y = df["Yield_kg_ha"]
 
 print("\n" + "=" * 60)
-print("FEATURES USED FOR TRAINING")
+print("FEATURES USED FOR TRAINING THE MODEL")
 print("=" * 60)
 for i, col in enumerate(X.columns, 1):
     print(f"  {i:>2}. {col}")
